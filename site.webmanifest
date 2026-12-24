@@ -1,0 +1,20 @@
+{
+  "name": "PaxQuant",
+  "short_name": "PaxQuant",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#1b2b44",
+  "background_color": "#1b2b44",
+  "icons": [
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
