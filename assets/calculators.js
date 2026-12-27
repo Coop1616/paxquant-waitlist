@@ -212,4 +212,19 @@
   if (capForm) initCapRate(capForm);
   var cfForm = document.querySelector('form[data-calculator="cash-flow"]');
   if (cfForm) initCashFlow(cfForm);
+  // Founding Beta prompt: smooth-scroll to the waitlist form and focus the email field.
+  document.querySelectorAll("[data-calc-beta-cta]").forEach(function (el) {
+    el.addEventListener("click", function (e) {
+      var target = document.getElementById("waitlist");
+      if (!target) return;
+      e.preventDefault();
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      var email = target.querySelector('input[name="email"]');
+      if (email && !email.disabled) {
+        setTimeout(function () { try { email.focus({ preventScroll: true }); } catch (err) { email.focus(); } }, reduce ? 0 : 650);
+      }
+      if (window.history && history.replaceState) history.replaceState(null, "", "#waitlist");
+    });
+  });
 })();
