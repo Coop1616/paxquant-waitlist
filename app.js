@@ -10,6 +10,34 @@
 
   const STORAGE_KEY = "pq-waitlist";
   const THEME_KEY = "pq-theme";
+  const UTM_KEY = "paxquant_utm";
+  const UTM_FIELDS = ["utm_source", "utm_medium", "utm_campaign"];
+
+  function readUtm() {
+    try {
+      const raw = sessionStorage.getItem(UTM_KEY);
+      if (!raw) return {};
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === "object" ? parsed : {};
+    } catch (e) { return {}; }
+  }
+
+  function captureUtm() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const found = {};
+      let any = false;
+      UTM_FIELDS.forEach(function (key) {
+        const value = params.get(key);
+        if (value) {
+          found[key] = String(value).slice(0, 200);
+          any = true;
+        }
+      });
+      if (any) sessionStorage.setItem(UTM_KEY, JSON.stringify(found));
+    } catch (e) {}
+  }
+  captureUtm();
 
   // ----- Theme toggle -----
   const root = document.documentElement;
@@ -125,9 +153,14 @@
         strategy: strategyInput ? strategyInput.value : "",
         plan: planInput ? planInput.value : "",
         source: "paxquant-waitlist",
+        page_path: window.location.pathname,
         submittedAt: new Date().toISOString(),
         _gotcha: gotchaInput ? gotchaInput.value : ""
       };
+      const utm = readUtm();
+      UTM_FIELDS.forEach(function (key) {
+        if (utm[key]) entry[key] = utm[key];
+      });
       writeStored();
 
       const btn = form.querySelector('button[type="submit"]');
@@ -145,6 +178,17 @@
           if (status) { status.className = "form-status is-error"; status.textContent = "Something went wrong. Please try again in a moment."; }
           return;
         }
+      }
+
+      if (typeof window.gtag === "function") {
+        const eventParams = {
+          event_category: "engagement",
+          page_path: window.location.pathname
+        };
+        UTM_FIELDS.forEach(function (key) {
+          if (utm[key]) eventParams[key] = utm[key];
+        });
+        window.gtag("event", "waitlist_signup", eventParams);
       }
 
       forms.forEach(function (f) { showSuccess(f, entry); });

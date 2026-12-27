@@ -224,7 +224,7 @@
       if (email && !email.disabled) {
         setTimeout(function () { try { email.focus({ preventScroll: true }); } catch (err) { email.focus(); } }, reduce ? 0 : 650);
       }
-      if (window.history && history.replaceState) history.replaceState(null, "", "#waitlist");
+      if (window.history && history.replaceState) history.replaceState(null, "", window.location.pathname + window.location.search + "#waitlist");
     });
   });
 })();
