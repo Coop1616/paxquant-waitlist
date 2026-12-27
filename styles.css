@@ -275,3 +275,19 @@ button, input, select { font: inherit; }
   height: 1px;
   overflow: hidden;
 }
+
+@media (max-width: 767px) {
+  .nav-mobile a,
+  .footer-links a,
+  .footer-domain,
+  .breadcrumbs a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 8px;
+  }
+  .nav-mobile { gap: 8px 12px; flex-wrap: wrap; }
+  .footer-links { gap: 4px 10px; }
+  .breadcrumbs ol { gap: 4px 8px; }
+  .calc-reset { white-space: nowrap; min-height: 44px; }
+}
