@@ -117,7 +117,13 @@
 }
 
 @media (max-width: 767px) {
-  .nav-mobile a,
+  .nav-mobile a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 6px;
+    font-size: 0.88rem;
+  }
   .footer-links a,
   .footer-domain,
   .breadcrumbs a {
@@ -126,7 +132,7 @@
     align-items: center;
     padding: 0 8px;
   }
-  .nav-mobile { gap: 8px 12px; flex-wrap: wrap; }
+  .nav-mobile { gap: 4px 10px; flex-wrap: wrap; justify-content: center; padding: 0 20px 8px; }
   .footer-links { gap: 4px 10px; }
   .breadcrumbs ol { gap: 4px 8px; }
   .calc-reset { white-space: nowrap; min-height: 44px; }

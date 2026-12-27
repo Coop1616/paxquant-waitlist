@@ -82,12 +82,12 @@
 
 /* Mobile nav: keep links on one line when News is added */
 @media (max-width: 860px) {
-  .nav-mobile { gap: 18px; flex-wrap: nowrap; }
+  .nav-mobile { gap: 4px 10px; flex-wrap: wrap; justify-content: center; padding: 0 20px 8px; }
   .nav-mobile a { white-space: nowrap; }
 }
-@media (max-width: 420px) {
-  .nav-mobile { gap: 12px; padding-left: 10px; padding-right: 10px; }
-  .nav-mobile a { font-size: 0.88rem; }
+@media (max-width: 767px) {
+  .nav-mobile { gap: 4px 10px; flex-wrap: wrap; justify-content: center; padding: 0 20px 8px; }
+  .nav-mobile a { font-size: 0.88rem; padding: 0 6px; min-height: 44px; }
 }
 @media (max-width: 960px) { .news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) {
