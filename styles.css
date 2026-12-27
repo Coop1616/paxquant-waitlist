@@ -265,3 +265,13 @@ button, input, select { font: inherit; }
 }
 
 [hidden] { display: none !important; }
+
+/* Formspree honeypot: visually hidden, not a visible CAPTCHA */
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}

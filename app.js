@@ -3,9 +3,8 @@
   "use strict";
 
   // ---------------------------------------------------------------------------
-  // FORMSPREE_ENDPOINT: paste your free Formspree form URL here, e.g.
-  //   const FORMSPREE_ENDPOINT = "https://formspree.io/f/abcdwxyz";
-  // Leave it empty to store signups in the visitor's browser only (localStorage).
+  // FORMSPREE_ENDPOINT: Formspree form URL that receives waitlist submissions.
+  // Email addresses are not stored in localStorage.
   // ---------------------------------------------------------------------------
   const FORMSPREE_ENDPOINT = "https://formspree.io/f/mrpkodgj";
 
@@ -40,10 +39,24 @@
   const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
   function readStored() {
-    try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "null"); } catch (e) { return null; }
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return null;
+      // Never keep an email address in localStorage. Migrate any older stored signup to a non-PII flag.
+      if (raw === "1") return { submitted: true };
+      try {
+        const parsed = JSON.parse(raw);
+        if (parsed && (parsed.submitted === true || parsed.submitted === "1" || parsed.email)) {
+          localStorage.setItem(STORAGE_KEY, "1");
+          return { submitted: true };
+        }
+      } catch (e) {}
+      localStorage.removeItem(STORAGE_KEY);
+      return null;
+    } catch (e) { return null; }
   }
-  function writeStored(entry) {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(entry)); } catch (e) {}
+  function writeStored() {
+    try { localStorage.setItem(STORAGE_KEY, "1"); } catch (e) {}
   }
 
   function showSuccess(form, entry) {
@@ -106,14 +119,16 @@
       }
       emailInput.removeAttribute("aria-invalid");
 
+      const gotchaInput = form.querySelector('input[name="_gotcha"]');
       const entry = {
         email: email,
         strategy: strategyInput ? strategyInput.value : "",
         plan: planInput ? planInput.value : "",
         source: "paxquant-waitlist",
-        submittedAt: new Date().toISOString()
+        submittedAt: new Date().toISOString(),
+        _gotcha: gotchaInput ? gotchaInput.value : ""
       };
-      writeStored(entry);
+      writeStored();
 
       const btn = form.querySelector('button[type="submit"]');
       if (FORMSPREE_ENDPOINT) {
@@ -145,7 +160,7 @@
 
   // Restore confirmation if this browser already joined.
   const stored = readStored();
-  if (stored && stored.email) forms.forEach(function (f) { showSuccess(f, stored); });
+  if (stored && stored.submitted) forms.forEach(function (f) { showSuccess(f, stored); });
 
   // ----- Scroll to waitlist + preselect tier -----
   function scrollToWaitlist() {
@@ -161,7 +176,7 @@
       setPlan(el.getAttribute("data-plan"));
       scrollToWaitlist();
       const already = readStored();
-      if (!(already && already.email)) {
+      if (!(already && already.submitted)) {
         const first = document.getElementById("hero-email");
         if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 600);
       }
