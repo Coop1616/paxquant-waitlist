@@ -1,0 +1,20 @@
+/* PaxQuant investor guides: /guides/ hub + /guides/<slug>/ article pages */
+.guide-toc { margin: 0 0 28px; padding: 18px 22px; border-radius: 14px; background: var(--surface-2); border: 1px solid var(--border); }
+.guide-toc h2 { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-strong); margin: 0 0 8px; }
+.guide-toc ol { margin: 0; padding-left: 22px; display: grid; gap: 6px; }
+.guide-toc a { color: var(--text); text-decoration: none; font-weight: 600; }
+.guide-toc a:hover { color: var(--accent-strong); text-decoration: underline; }
+.article-body .formula { margin: 14px 0; padding: 14px 18px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.95rem; color: var(--text); overflow-wrap: anywhere; }
+.article-body .calc-table-wrap { margin: 16px 0; }
+.article-body .table-note { font-size: 0.88rem; color: var(--muted); margin-top: 8px; }
+.article-body h2, .article-body h3 { scroll-margin-top: calc(var(--header-h, 72px) + 16px); }
+.article-body .callout { margin: 18px 0; padding: 16px 20px; border-radius: 14px; border: 1px solid var(--border); border-left: 4px solid var(--accent); background: var(--surface); color: var(--muted); }
+.article-body .callout strong { color: var(--text); }
+.guide-faq { margin-top: 44px; }
+.guide-faq h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: 16px; }
+.guide-faq .faq-list { display: grid; gap: 12px; }
+.guides-hub-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 720px) { .guides-hub-grid { grid-template-columns: minmax(0, 1fr); } }
+.guide-byline { margin-top: 12px; color: var(--muted); font-size: 0.9rem; }
+.article-body .calc-table th, .article-body .calc-table td { white-space: normal; }
+@media (max-width: 560px) { .article-body .calc-table th, .article-body .calc-table td { padding: 9px 10px; font-size: 0.88rem; } }
