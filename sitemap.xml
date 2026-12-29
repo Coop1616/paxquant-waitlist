@@ -17,8 +17,13 @@
   </url>
   <url>
     <loc>https://paxquant.com/news/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://paxquant.com/news/10-year-treasury-near-5-percent-investors-await-fed-minutes-december-29-2026/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://paxquant.com/news/10-year-treasury-tops-5-percent-mortgage-rates-above-7-december-2026/</loc>
@@ -31,8 +36,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://paxquant.com/news/pending-home-sales-third-straight-record-low-new-home-supply-2026/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://paxquant.com/news/existing-home-sales-drop-lowest-since-2010-supply-climbs/</loc>
     <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://paxquant.com/news/service-properties-trust-525-million-credit-facility-2030/</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -46,6 +61,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://paxquant.com/news/google-7-billion-data-center-terawulf-5-25-billion-notes/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://paxquant.com/news/new-york-data-center-protections-law-460-us-moratoriums/</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
@@ -53,6 +73,11 @@
   <url>
     <loc>https://paxquant.com/news/sfr-cap-rates-jump-7-36-percent-q3-2026/</loc>
     <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://paxquant.com/news/cities-ease-affordable-housing-mandates-development-stalls/</loc>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

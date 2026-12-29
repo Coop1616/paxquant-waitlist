@@ -96,3 +96,9 @@
   .topic-filters { gap: 8px; }
   .topic-pill { padding: 8px 13px; font-size: 0.88rem; }
 }
+
+/* Five mobile navigation links on news pages */
+@media (max-width: 480px) {
+  .nav-mobile:has(a[href="/news/"][aria-current="page"]) { gap: 2px 4px; padding-left: 12px; padding-right: 12px; }
+  .nav-mobile:has(a[href="/news/"][aria-current="page"]) a { font-size: 0.8rem; padding-left: 3px; padding-right: 3px; }
+}
