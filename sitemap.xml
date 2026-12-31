@@ -17,8 +17,13 @@
   </url>
   <url>
     <loc>https://paxquant.com/news/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://paxquant.com/news/fed-minutes-more-hikes-2027-treasury-5-07-percent-december-31-2026/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://paxquant.com/news/10-year-treasury-climbs-5-07-percent-fed-minutes-december-30-2026/</loc>
@@ -42,7 +47,7 @@
   </url>
   <url>
     <loc>https://paxquant.com/news/home-prices-up-1-9-percent-falling-real-terms-17-months-october-2026/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -53,6 +58,11 @@
   <url>
     <loc>https://paxquant.com/news/existing-home-sales-drop-lowest-since-2010-supply-climbs/</loc>
     <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://paxquant.com/news/9-6-billion-cmbs-loans-left-special-servicing-2026-office/</loc>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -68,6 +78,11 @@
   <url>
     <loc>https://paxquant.com/news/733b-cre-loans-mature-2027-lenders-pull-back-extensions/</loc>
     <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://paxquant.com/news/blackstone-data-centers-long-term-big-tech-leases/</loc>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -91,6 +106,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://paxquant.com/news/federal-institutional-single-family-purchase-ban-road-act-2027/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://paxquant.com/news/ai-data-center-boom-masks-housing-construction-slowdown/</loc>
     <lastmod>2026-12-30</lastmod>
     <priority>0.7</priority>
@@ -98,11 +118,6 @@
   <url>
     <loc>https://paxquant.com/news/cities-ease-affordable-housing-mandates-development-stalls/</loc>
     <lastmod>2026-12-29</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://paxquant.com/news/federal-institutional-single-family-purchase-ban-road-act-2027/</loc>
-    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
