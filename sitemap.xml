@@ -17,8 +17,13 @@
   </url>
   <url>
     <loc>https://paxquant.com/news/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://paxquant.com/news/mortgage-rates-end-2026-7-25-percent-10-year-treasury-5-21-percent/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://paxquant.com/news/fed-minutes-more-hikes-2027-treasury-5-07-percent-december-31-2026/</loc>
@@ -46,6 +51,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://paxquant.com/news/housing-market-freeze-likely-carry-into-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://paxquant.com/news/home-prices-up-1-9-percent-falling-real-terms-17-months-october-2026/</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
@@ -58,6 +68,11 @@
   <url>
     <loc>https://paxquant.com/news/existing-home-sales-drop-lowest-since-2010-supply-climbs/</loc>
     <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://paxquant.com/news/42-percent-2027-fixed-rate-cmbs-maturities-need-new-equity/</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -78,6 +93,11 @@
   <url>
     <loc>https://paxquant.com/news/733b-cre-loans-mature-2027-lenders-pull-back-extensions/</loc>
     <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://paxquant.com/news/texas-data-center-pipeline-132-gw-january-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -103,6 +123,11 @@
   <url>
     <loc>https://paxquant.com/news/sfr-cap-rates-jump-7-36-percent-q3-2026/</loc>
     <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://paxquant.com/news/jobless-claims-188000-near-lowest-since-1969-january-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
